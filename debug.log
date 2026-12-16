@@ -1,0 +1,6 @@
+[16948:25640:1217/010213.587:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[16948:17100:1217/010213.589:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.v2.filemap.sogouime
+[16948:25640:1217/010213.589:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[16948:17100:1217/010213.589:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[16948:25640:1217/010213.589:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[16948:17100:1217/010213.589:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
