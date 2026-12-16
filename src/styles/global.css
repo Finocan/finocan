@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'DistantGalaxy';
+  src: url('/fonts/江西拙楷3.0.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 全局应用自定义字体 */
+html, body, button, input, textarea {
+  font-family: 'DistantGalaxy', 'Roboto', system-ui, -apple-system, sans-serif !important;
+}
