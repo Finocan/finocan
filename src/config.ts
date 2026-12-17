@@ -54,8 +54,8 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.gif", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "Lorem Ipsum",
-	bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+	name: "Finocan",
+	bio: "胆小鬼连幸福都会害怕，碰到棉花都会受伤，有时还会被幸福所伤",
 	links: [
 		{
 			name: "Twitter",
